@@ -9,9 +9,9 @@
   --loam-gold-light: #C42340;
   --loam-gold-glow: rgba(196, 35, 64, 0.40);
   --loam-burgundy: #800020;
-  --font-serif: 'Instrument Serif', 'Newsreader', 'Cormorant Garamond', Georgia, serif;
-  --font-sans: 'Instrument Sans', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --font-arabic: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-serif: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-arabic: 'Cairo', system-ui, -apple-system, sans-serif;
   --font-display: var(--font-serif);
 }
 
