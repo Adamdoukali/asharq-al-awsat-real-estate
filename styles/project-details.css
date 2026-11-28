@@ -1207,10 +1207,16 @@ body.theme-villas .loam-btn-primary:hover {
   .proj-hero-actions {
     flex-direction: column !important;
     width: 100% !important;
-    gap: 10px !important;
+    gap: 12px !important;
   }
   .proj-hero-actions a {
     width: 100% !important;
+    min-height: 48px !important;
+    border-radius: 12px !important;
+    font-size: 0.88rem !important;
+    font-weight: 600 !important;
+    display: inline-flex !important;
+    align-items: center !important;
     justify-content: center !important;
     text-align: center !important;
     box-sizing: border-box !important;
