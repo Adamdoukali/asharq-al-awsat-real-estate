@@ -160,11 +160,72 @@
           </div>
         </div>
 
-        <div class="proj-story-visual">
-          <img src="assets/projects/palmares_2.jpg" alt="Perspective Résidence Palmares">
+        <div class="proj-story-visual proj-story-slider" id="palmares-showcase-slider" aria-roledescription="carousel" aria-label="Découverte visuelle Résidence Palmares" onclick="openShowcaseLightbox()">
+          
+          <!-- Slide Track -->
+          <div class="proj-slider-track">
+            <!-- Slide 1: Facade & Commerces (Similar to original render) -->
+            <div class="proj-slide active" data-slide="0">
+              <img src="assets/projects/palmares/palmares-facade-main.jpg" alt="Façade & Rez-de-chaussée commercial Résidence Palmares" loading="eager">
+            </div>
+
+            <!-- Slide 2: Jardins & Jeux -->
+            <div class="proj-slide" data-slide="1">
+              <img src="assets/projects/palmares/palmares-jardins-jeux.jpg" alt="Espaces verts et aires de jeux enfants Palmares" loading="lazy">
+            </div>
+
+            <!-- Slide 3: Bassins & Solariums -->
+            <div class="proj-slide" data-slide="2">
+              <img src="assets/projects/palmares/palmares-piscine-jour.jpg" alt="4 bassins privatifs et solariums Palmares" loading="lazy">
+            </div>
+
+            <!-- Slide 4: Promenades Intérieures -->
+            <div class="proj-slide" data-slide="3">
+              <img src="assets/projects/palmares/palmares-promenade.jpg" alt="Promenades piétonnes paysagères Palmares" loading="lazy">
+            </div>
+
+            <!-- Slide 5: Éclairage Nocturne -->
+            <div class="proj-slide" data-slide="4">
+              <img src="assets/projects/palmares/palmares-nuit-led.jpg" alt="Architecture nocturne et sécurité 24/7 Palmares" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Top Badge & Slide Counter -->
+          <div class="proj-slider-top-bar">
+            <span class="proj-slider-pill">
+              <span class="proj-slider-dot-live"></span>
+              <span id="proj-slider-badge-text">✦ Façades & Commerces</span>
+            </span>
+            <div class="proj-slider-counter">
+              <span id="proj-slider-current">01</span><span class="proj-slider-sep">/</span><span>05</span>
+            </div>
+          </div>
+
+          <!-- Controls: Prev / Next -->
+          <button type="button" class="proj-slider-arrow prev" aria-label="Perspective précédente" onclick="event.stopPropagation(); changeShowcaseSlide(-1);">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button type="button" class="proj-slider-arrow next" aria-label="Perspective suivante" onclick="event.stopPropagation(); changeShowcaseSlide(1);">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+
+          <!-- Dynamic Caption -->
           <div class="proj-visual-caption">
-            <h3 style="font-family: var(--font-serif); font-size: 1.5rem; font-weight: 400; margin-bottom: 4px;">Complexe Vivant & Moderne</h3>
-            <p style="font-size: 0.88rem; color: rgba(255, 255, 255, 0.8); margin: 0;">Façades contemporaines rythmées, commerces en rez-de-chaussée et cours intérieures piétonnes.</p>
+            <div class="proj-slider-indicators" id="proj-slider-dots">
+              <button type="button" class="proj-slider-dot active" aria-label="Perspective 1" onclick="event.stopPropagation(); goToShowcaseSlide(0);"></button>
+              <button type="button" class="proj-slider-dot" aria-label="Perspective 2" onclick="event.stopPropagation(); goToShowcaseSlide(1);"></button>
+              <button type="button" class="proj-slider-dot" aria-label="Perspective 3" onclick="event.stopPropagation(); goToShowcaseSlide(2);"></button>
+              <button type="button" class="proj-slider-dot" aria-label="Perspective 4" onclick="event.stopPropagation(); goToShowcaseSlide(3);"></button>
+              <button type="button" class="proj-slider-dot" aria-label="Perspective 5" onclick="event.stopPropagation(); goToShowcaseSlide(4);"></button>
+            </div>
+            <h3 id="proj-slider-title" style="font-family: var(--font-serif); font-size: 1.5rem; font-weight: 400; margin-bottom: 4px; transition: opacity 0.25s ease;">Complexe Vivant & Moderne</h3>
+            <p id="proj-slider-desc" style="font-size: 0.88rem; color: rgba(255, 255, 255, 0.85); margin: 0; line-height: 1.45; transition: opacity 0.25s ease;">Façades contemporaines rythmées, commerces en rez-de-chaussée et cours intérieures piétonnes.</p>
+          </div>
+
+          <!-- Hint Click to Zoom -->
+          <div class="proj-slider-zoom-hint" title="Cliquer pour agrandir en haute définition">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            <span>HD ↗</span>
           </div>
         </div>
       </div>
@@ -660,6 +721,149 @@
         }, 4000);
       });
     }
+
+    // ==========================================================================
+    // Interactive Showcase Slider (Palmares Architecture & Living Perspectives)
+    // ==========================================================================
+    const showcaseData = [
+      {
+        src: 'assets/projects/palmares/palmares-facade-main.jpg',
+        badge: '✦ Façades & Commerces',
+        title: 'Complexe Vivant & Moderne',
+        desc: 'Façades contemporaines rythmées, commerces en rez-de-chaussée et cours intérieures piétonnes.'
+      },
+      {
+        src: 'assets/projects/palmares/palmares-jardins-jeux.jpg',
+        badge: '✦ Cadre Familial',
+        title: 'Espaces Verts & Aires Récréatives',
+        desc: 'Jardins paysagers clos, aires de jeux pour enfants et cheminements sécurisés au cœur du domaine.'
+      },
+      {
+        src: 'assets/projects/palmares/palmares-piscine-jour.jpg',
+        badge: '✦ Détente & Résidence',
+        title: '4 Bassins & Solariums Privés',
+        desc: 'Espaces aquatiques exclusifs et bains de soleil au cœur du domaine pour une sérénité totale.'
+      },
+      {
+        src: 'assets/projects/palmares/palmares-promenade.jpg',
+        badge: '✦ Circulations Douces',
+        title: 'Promenades Piétonnes & Calme',
+        desc: 'Allées paysagères préservées de la circulation, à quelques minutes du Grand Stade de Tanger.'
+      },
+      {
+        src: 'assets/projects/palmares/palmares-nuit-led.jpg',
+        badge: '✦ Ambiance Nocturne',
+        title: 'Architecture Nocturne & Sécurité 24/7',
+        desc: 'Mise en lumière par bandeaux LED intégrés, gardiennage 24/7 et surveillance continue.'
+      }
+    ];
+
+    let currentShowcaseIdx = 0;
+    let showcaseTimer = null;
+    const SHOWCASE_INTERVAL = 5500;
+
+    function updateShowcaseUI(idx) {
+      const slider = document.getElementById('palmares-showcase-slider');
+      if (!slider) return;
+      const slides = slider.querySelectorAll('.proj-slide');
+      const dots = slider.querySelectorAll('.proj-slider-dot');
+      const badge = document.getElementById('proj-slider-badge-text');
+      const counter = document.getElementById('proj-slider-current');
+      const title = document.getElementById('proj-slider-title');
+      const desc = document.getElementById('proj-slider-desc');
+
+      if (!slides.length) return;
+
+      slides.forEach((s, i) => {
+        s.classList.toggle('active', i === idx);
+      });
+
+      dots.forEach((d, i) => {
+        d.classList.toggle('active', i === idx);
+      });
+
+      if (counter) {
+        counter.textContent = String(idx + 1).padStart(2, '0');
+      }
+
+      const item = showcaseData[idx];
+      if (item) {
+        if (badge) badge.textContent = item.badge;
+        if (title) {
+          title.style.opacity = '0';
+          setTimeout(() => {
+            title.textContent = item.title;
+            title.style.opacity = '1';
+          }, 180);
+        }
+        if (desc) {
+          desc.style.opacity = '0';
+          setTimeout(() => {
+            desc.textContent = item.desc;
+            desc.style.opacity = '1';
+          }, 180);
+        }
+      }
+    }
+
+    function goToShowcaseSlide(idx) {
+      currentShowcaseIdx = (idx + showcaseData.length) % showcaseData.length;
+      updateShowcaseUI(currentShowcaseIdx);
+      restartShowcaseTimer();
+    }
+
+    function changeShowcaseSlide(direction) {
+      goToShowcaseSlide(currentShowcaseIdx + direction);
+    }
+
+    function openShowcaseLightbox() {
+      const activeData = showcaseData[currentShowcaseIdx];
+      if (activeData && typeof openLightbox === 'function') {
+        openLightbox(activeData.src);
+      }
+    }
+
+    function startShowcaseTimer() {
+      stopShowcaseTimer();
+      showcaseTimer = setInterval(() => {
+        currentShowcaseIdx = (currentShowcaseIdx + 1) % showcaseData.length;
+        updateShowcaseUI(currentShowcaseIdx);
+      }, SHOWCASE_INTERVAL);
+    }
+
+    function stopShowcaseTimer() {
+      if (showcaseTimer) {
+        clearInterval(showcaseTimer);
+        showcaseTimer = null;
+      }
+    }
+
+    function restartShowcaseTimer() {
+      stopShowcaseTimer();
+      startShowcaseTimer();
+    }
+
+    // Init showcase slider events
+    (function initShowcase() {
+      const slider = document.getElementById('palmares-showcase-slider');
+      if (!slider) return;
+
+      startShowcaseTimer();
+      slider.addEventListener('mouseenter', stopShowcaseTimer);
+      slider.addEventListener('mouseleave', startShowcaseTimer);
+
+      let touchStartX = 0;
+      slider.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      slider.addEventListener('touchend', (e) => {
+        const touchEndX = e.changedTouches[0].screenX;
+        const diff = touchEndX - touchStartX;
+        if (Math.abs(diff) > 40) {
+          changeShowcaseSlide(diff < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+    })();
   </script>
 
 </body>

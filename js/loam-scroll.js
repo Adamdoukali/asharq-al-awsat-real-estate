@@ -9,14 +9,17 @@
   document.addEventListener('DOMContentLoaded', () => {
     const isMobile = window.innerWidth <= 900 || ('ontouchstart' in window && window.innerWidth <= 1024);
 
-    // 1. Initialize Lenis Smooth Scroll Engine & Holding Group Discrete Page Controller
+    // 1. Initialize Lenis Smooth Scroll Engine (Buttery Smooth Inertia Scrolling)
     let lenis = null;
     if (typeof Lenis !== 'undefined') {
       lenis = new Lenis({
         duration: 1.15,
         easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
         orientation: 'vertical',
-        smoothWheel: false, // Controlled discretely by wheel accumulator on desktop
+        gestureOrientation: 'vertical',
+        smoothWheel: true,
+        wheelMultiplier: 1.0,
+        touchMultiplier: 1.2,
         syncTouch: false
       });
       window.lenis = lenis;
@@ -37,7 +40,7 @@
       }
     }
 
-    // 2. Discrete Page Navigation & Scroll Indicator System (Exact Holding Group Engine)
+    // 2. Discrete Page Navigation & Scroll Indicator System
     const pageIds = [
       '#hero',
       '#palmares',
@@ -48,8 +51,6 @@
     ];
 
     let currentPageIndex = 0;
-    let isPageScrolling = false;
-    let pageScrollLockTimer = null;
     const masterHeader = document.getElementById('master-header');
     const scrollDots = document.querySelectorAll('.scroll-dot');
 
@@ -74,11 +75,9 @@
       }
     }
 
-    const isMobileMode = () => window.innerWidth <= 900 || (('ontouchstart' in window) && window.innerWidth <= 1024);
-
-    // Dynamic Header & Scroll Position Tracking (Mobile & Free Scroll)
-    window.addEventListener('scroll', () => {
-      const scrollY = window.scrollY || window.pageYOffset;
+    // Synchronize scroll position across desktop & mobile
+    function syncScrollState() {
+      const scrollY = window.scrollY || (lenis ? lenis.scroll : window.pageYOffset);
       if (masterHeader) {
         if (scrollY > 50) {
           masterHeader.classList.add('scrolled');
@@ -87,20 +86,28 @@
         }
       }
 
+      const vh = window.innerHeight;
       pageIds.forEach((id, idx) => {
         const el = document.querySelector(id);
         if (el) {
           const rect = el.getBoundingClientRect();
-          if (rect.top <= window.innerHeight * 0.45 && rect.bottom >= window.innerHeight * 0.45) {
-            currentPageIndex = idx;
-            window.currentPageIndex = idx;
-            updatePageIndicator(idx);
+          if (rect.top <= vh * 0.45 && rect.bottom >= vh * 0.45) {
+            if (currentPageIndex !== idx) {
+              currentPageIndex = idx;
+              window.currentPageIndex = idx;
+              updatePageIndicator(idx);
+            }
           }
         }
       });
-    }, { passive: true });
+    }
 
-    // Discrete Page Navigation Function (Same as Holding Group)
+    window.addEventListener('scroll', syncScrollState, { passive: true });
+    if (lenis) {
+      lenis.on('scroll', syncScrollState);
+    }
+
+    // Page Navigation Function (Smooth Lenis Gliding)
     function goToPage(targetIndex, instant = false) {
       if (targetIndex < 0) targetIndex = 0;
       if (targetIndex >= pageIds.length) targetIndex = pageIds.length - 1;
@@ -113,43 +120,20 @@
       updatePageIndicator(targetIndex);
       checkHeaderScroll(targetIndex);
 
-      // Mobile Handling: Native smooth scrolling with NO lock
-      if (isMobileMode()) {
-        if (targetIndex === 0) {
-          window.scrollTo({ top: 0, behavior: instant ? 'auto' : 'smooth' });
-        } else if (targetEl) {
-          targetEl.scrollIntoView({ behavior: instant ? 'auto' : 'smooth' });
-        }
-        return;
-      }
-
-      // Desktop Handling: Discrete snap navigation with Lenis & lock
-      isPageScrolling = true;
-      window.isPageScrolling = true;
-      clearTimeout(pageScrollLockTimer);
-
       if (instant) {
         if (lenis) {
           lenis.scrollTo(targetIndex === 0 ? 0 : targetEl, { immediate: true });
         } else {
           window.scrollTo(0, targetIndex === 0 ? 0 : targetEl.offsetTop);
         }
-        isPageScrolling = false;
-        window.isPageScrolling = false;
         return;
       }
 
       if (lenis) {
         lenis.scrollTo(targetIndex === 0 ? 0 : targetEl, {
           duration: 1.15,
-          lock: true,
-          onComplete: () => {
-            clearTimeout(pageScrollLockTimer);
-            pageScrollLockTimer = setTimeout(() => {
-              isPageScrolling = false;
-              window.isPageScrolling = false;
-            }, 100);
-          }
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          lock: false
         });
       } else {
         if (targetIndex === 0) {
@@ -158,17 +142,13 @@
           targetEl.scrollIntoView({ behavior: 'smooth' });
         }
       }
-
-      pageScrollLockTimer = setTimeout(() => {
-        isPageScrolling = false;
-        window.isPageScrolling = false;
-      }, 1300);
     }
     window.goToPage = goToPage;
 
     // Dot Navigation Click Listeners
     scrollDots.forEach((dot, index) => {
-      dot.addEventListener('click', () => {
+      dot.addEventListener('click', (e) => {
+        e.preventDefault();
         goToPage(index);
       });
     });
@@ -185,72 +165,24 @@
       });
     });
 
-    // Wheel Event Interception: Active ONLY on Desktop Mice/Trackpads (Same as Holding Group)
-    let wheelAccumulator = 0;
-    let wheelResetTimeout = null;
-    const WHEEL_THRESHOLD = 26;
+    // Keyboard Navigation (Arrow keys, Space, PageUp/Down, Home/End)
+    window.addEventListener('keydown', (e) => {
+      const navKeys = ['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Space', 'Home', 'End'];
+      if (navKeys.includes(e.code)) {
+        if (e.target && e.target.matches('input, textarea, select, button')) return;
+        e.preventDefault();
 
-    window.addEventListener('wheel', (e) => {
-      // Allow natural fluid scrolling on mobile devices
-      if (isMobileMode()) return;
-
-      // Prevent continuous browser scrolling on desktop for 7 crisp slides
-      e.preventDefault();
-
-      if (isPageScrolling) return;
-
-      wheelAccumulator += e.deltaY;
-      clearTimeout(wheelResetTimeout);
-      wheelResetTimeout = setTimeout(() => {
-        wheelAccumulator = 0;
-      }, 200);
-
-      if (wheelAccumulator >= WHEEL_THRESHOLD) {
-        wheelAccumulator = 0;
-        if (currentPageIndex < pageIds.length - 1) {
-          goToPage(currentPageIndex + 1);
-        }
-      } else if (wheelAccumulator <= -WHEEL_THRESHOLD) {
-        wheelAccumulator = 0;
-        if (currentPageIndex > 0) {
-          goToPage(currentPageIndex - 1);
+        if (e.code === 'ArrowDown' || e.code === 'PageDown' || e.code === 'Space') {
+          if (currentPageIndex < pageIds.length - 1) goToPage(currentPageIndex + 1);
+        } else if (e.code === 'ArrowUp' || e.code === 'PageUp') {
+          if (currentPageIndex > 0) goToPage(currentPageIndex - 1);
+        } else if (e.code === 'Home') {
+          goToPage(0);
+        } else if (e.code === 'End') {
+          goToPage(pageIds.length - 1);
         }
       }
-    }, { passive: false });
-
-    // Touch Swipe Handling: Only active on desktop/large screens, NEVER block mobile thumb scrolling
-    let touchStartY = 0;
-    let touchStartX = 0;
-    let touchStartTime = 0;
-
-    window.addEventListener('touchstart', (e) => {
-      if (isMobileMode()) return;
-      if (e.touches.length > 0) {
-        touchStartY = e.touches[0].clientY;
-        touchStartX = e.touches[0].clientX;
-        touchStartTime = Date.now();
-      }
-    }, { passive: true });
-
-    window.addEventListener('touchend', (e) => {
-      if (isMobileMode()) return;
-      if (isPageScrolling) return;
-      if (e.changedTouches.length > 0) {
-        const touchEndY = e.changedTouches[0].clientY;
-        const touchEndX = e.changedTouches[0].clientX;
-        const deltaY = touchStartY - touchEndY;
-        const deltaX = touchStartX - touchEndX;
-        const duration = Date.now() - touchStartTime;
-
-        if (Math.abs(deltaY) > Math.abs(deltaX) && Math.abs(deltaY) > 38 && duration < 750) {
-          if (deltaY > 0 && currentPageIndex < pageIds.length - 1) {
-            goToPage(currentPageIndex + 1);
-          } else if (deltaY < 0 && currentPageIndex > 0) {
-            goToPage(currentPageIndex - 1);
-          }
-        }
-      }
-    }, { passive: true });
+    });
 
     // 2. Differential Speed Parallax Scroll Engine (Background vs Foreground at Different Speeds)
     if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
