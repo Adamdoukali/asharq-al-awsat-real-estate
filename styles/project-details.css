@@ -9,6 +9,22 @@
   --loam-gold-light: #C42340;
   --loam-gold-glow: rgba(196, 35, 64, 0.40);
   --loam-burgundy: #800020;
+  --font-serif: 'Instrument Serif', 'Newsreader', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Instrument Sans', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-arabic: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-display: var(--font-serif);
+}
+
+/* Unslop RTL & Letter-Spacing Standards (references/rtl.md & references/signs.md) */
+[lang="ar"], .ar, [dir="rtl"] {
+  letter-spacing: 0 !important;
+}
+
+.proj-hero-badge,
+.proj-spec-label,
+.proj-metric-item span,
+.proj-cross-badge {
+  text-transform: none;
 }
 
 /* ==========================================================================
@@ -107,7 +123,7 @@ body.theme-villas .loam-btn-primary:hover {
   object-fit: cover;
   filter: brightness(0.96) contrast(1.04);
   transform: scale(1.03);
-  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: transform;
 }
 
@@ -141,8 +157,8 @@ body.theme-villas .loam-btn-primary:hover {
   gap: 10px;
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: rgba(255, 255, 255, 0.7);
 }
 
@@ -174,8 +190,8 @@ body.theme-villas .loam-btn-primary:hover {
   backdrop-filter: blur(12px);
   font-size: 0.74rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: #FFFFFF;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
 }
@@ -267,8 +283,8 @@ body.theme-villas .loam-btn-primary:hover {
 
 .proj-metric-item span {
   font-size: 0.74rem;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  text-transform: none;
+  letter-spacing: 0.01em;
   color: rgba(255, 255, 255, 0.65);
 }
 
@@ -314,8 +330,8 @@ body.theme-villas .loam-btn-primary:hover {
   gap: 8px;
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--loam-gold, #9E1B32);
   margin-bottom: 10px;
 }
@@ -477,8 +493,8 @@ body.theme-villas .loam-btn-primary:hover {
   border-radius: 40px;
   color: #FFFFFF;
   font-size: 0.74rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   font-weight: 600;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
 }
@@ -512,7 +528,7 @@ body.theme-villas .loam-btn-primary:hover {
   font-family: var(--font-sans);
   font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.01em;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
 }
 
@@ -676,8 +692,8 @@ body.theme-villas .loam-btn-primary:hover {
 
 .proj-spec-label {
   font-size: 0.74rem;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  text-transform: none;
+  letter-spacing: 0.01em;
   color: #64748B;
 }
 
@@ -778,7 +794,7 @@ body.theme-villas .loam-btn-primary:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .proj-gallery-item:hover img {
@@ -853,8 +869,8 @@ body.theme-villas .loam-btn-primary:hover {
 .proj-plan-btn .plan-tag {
   font-size: 0.75rem;
   color: var(--loam-gold, #9E1B32);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
 }
 
 .proj-plan-viewer {
@@ -911,8 +927,8 @@ body.theme-villas .loam-btn-primary:hover {
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--loam-gold, #9E1B32);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
 }
 
 /* ==========================================================================
@@ -1084,8 +1100,8 @@ body.theme-villas .loam-btn-primary:hover {
 
 .proj-cross-badge {
   font-size: 0.72rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--loam-gold-light, #DFC282);
   font-weight: 700;
   margin-bottom: 6px;

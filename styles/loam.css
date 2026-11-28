@@ -1,7 +1,7 @@
 /* Loam House Architectural Luxury Engine — Asharq Real Estate
    Faithfully crafted to replicate the full-screen cinematic scroll of residences.loamhouse.com.au */
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap');
 
 :root {
   --loam-bg: #0C0E12;
@@ -11,8 +11,9 @@
   --loam-gold: #C5A059;
   --loam-gold-light: #DFC282;
   --loam-border: rgba(255, 255, 255, 0.14);
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
-  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Instrument Serif', 'Newsreader', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Instrument Sans', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-arabic: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, sans-serif;
   --font-display: var(--font-serif);
 
   --radius-pill: 9999px;
@@ -50,6 +51,19 @@ p.desktop-only {
 html {
   scrollbar-width: thin;
   scrollbar-color: rgba(197, 160, 89, 0.35) transparent;
+}
+
+/* Unslop RTL & Letter-Spacing Standards (references/rtl.md & references/signs.md) */
+[lang="ar"], .ar, [dir="rtl"] {
+  letter-spacing: 0 !important;
+}
+
+.loam-eyebrow,
+.card-eyebrow,
+.section-tagline,
+.card-field label,
+.loam-spec-item span {
+  text-transform: none;
 }
 
 html.lenis, html.lenis body {
@@ -93,7 +107,7 @@ body {
   border: 1px solid #B91C1C !important;
   font-weight: 800 !important;
   letter-spacing: 0.12em !important;
-  text-transform: uppercase !important;
+  text-transform: none !important;
   box-shadow: 0 4px 14px rgba(220, 38, 38, 0.35) !important;
 }
 
@@ -150,7 +164,7 @@ body {
   pointer-events: none;
   opacity: 0;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
-  transition: opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1), transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: opacity 0.25s cubic-bezier(0.22, 1, 0.36, 1), transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .scroll-dot:hover {
@@ -205,8 +219,8 @@ body {
   gap: 8px;
   font-size: 0.82rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: #0E1015;
   text-decoration: none;
   transition: color 0.25s ease;
@@ -296,8 +310,8 @@ body {
   color: #0E1015;
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   text-decoration: none;
   backdrop-filter: blur(8px);
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
@@ -321,8 +335,8 @@ body {
   color: #FFFFFF;
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   text-decoration: none;
   box-shadow: 0 4px 14px rgba(158, 27, 50, 0.25);
   transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
@@ -403,8 +417,8 @@ body {
 
 .loam-eyebrow {
   font-size: 0.78rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--loam-gold-light);
   font-weight: 600;
 }
@@ -456,8 +470,8 @@ body {
 
 .card-eyebrow {
   font-size: 0.74rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--loam-gold-light);
   font-weight: 600;
   margin-bottom: 8px;
@@ -493,8 +507,8 @@ body {
 
 .card-field label {
   font-size: 0.68rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: rgba(255, 255, 255, 0.72);
   margin-bottom: 6px;
 }
@@ -634,8 +648,8 @@ body {
 
 .section-tagline {
   font-size: 0.74rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--loam-gold-light);
   font-weight: 600;
   margin-top: 4px;
@@ -653,7 +667,7 @@ body {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
   border: 1px solid rgba(255, 255, 255, 0.2);
   margin: 6px 0 8px;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
 }
 
 .loam-project-brand-badge:hover {
@@ -764,8 +778,8 @@ body {
 
 .loam-fig span {
   font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: rgba(255, 255, 255, 0.65);
   margin-top: 6px;
 }
@@ -1131,8 +1145,8 @@ body {
 
 .loam-spec-item span {
   font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: #64748B;
   display: block;
   margin-bottom: 4px;
@@ -1183,8 +1197,8 @@ body {
   border-radius: 9999px;
   font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--loam-gold);
   backdrop-filter: blur(8px);
   box-shadow: 0 4px 12px rgba(158, 27, 50, 0.15);
@@ -1193,7 +1207,7 @@ body {
 .loam-plan-canvas-caption {
   font-size: 0.8rem;
   color: #64748B;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.01em;
   margin-top: 14px;
   text-align: center;
 }
@@ -1291,7 +1305,7 @@ body {
   flex-direction: column;
   overflow-y: auto;
   transform: translateX(100%);
-  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
   padding: 40px;
 }
 
@@ -1384,8 +1398,8 @@ body {
 .loam-footer-col h4 {
   font-family: var(--font-sans);
   font-size: 0.75rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--loam-gold, #9E1B32);
   margin-bottom: 20px;
 }
