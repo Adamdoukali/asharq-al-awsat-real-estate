@@ -54,7 +54,9 @@ html {
 }
 
 /* Unslop RTL & Letter-Spacing Standards (references/rtl.md & references/signs.md) */
-[lang="ar"], .ar, [dir="rtl"] {
+[lang="ar"],
+.ar,
+[dir="rtl"] {
   letter-spacing: 0 !important;
 }
 
@@ -66,7 +68,8 @@ html {
   text-transform: none;
 }
 
-html.lenis, html.lenis body {
+html.lenis,
+html.lenis body {
   height: auto;
 }
 
@@ -92,7 +95,12 @@ body {
 }
 
 /* Section Scroll Snap & Offset Grounding (Holding Style) */
-#hero, #palmares, #assalam, #villas, #maps, #contact {
+#hero,
+#palmares,
+#assalam,
+#villas,
+#maps,
+#contact {
   scroll-margin-top: 70px !important;
 }
 
@@ -186,6 +194,258 @@ body {
 }
 
 /* ==========================================================================
+   Header Top Utility Bar: Contacts (+212) & Social Media
+   High-Precision Luxury Utility Strip (Identical to holding spec)
+   ========================================================================== */
+.header-top-bar {
+  width: 100%;
+  background: #FFFFFF;
+  border-bottom: 1px solid rgba(14, 16, 21, 0.07);
+  box-sizing: border-box;
+}
+
+.header-top-bar-inner {
+  width: 100%;
+  max-width: 100%;
+  padding: 7px 4vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  font-family: var(--font-sans, 'Inter', -apple-system, sans-serif);
+}
+
+.top-bar-contacts {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  white-space: nowrap;
+}
+
+.top-bar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #374151;
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.top-bar-link:hover {
+  color: #9E1B32;
+  transform: translateY(-0.5px);
+}
+
+.top-bar-icon {
+  color: #4B5563;
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.top-bar-link:hover .top-bar-icon {
+  color: #9E1B32;
+}
+
+.top-bar-divider {
+  color: rgba(14, 16, 21, 0.2);
+  font-weight: 300;
+  font-size: 0.82rem;
+  user-select: none;
+  margin: 0 2px;
+}
+
+.top-bar-socials {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.top-bar-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: #374151;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+
+.top-bar-social-link:hover {
+  color: #9E1B32;
+  transform: translateY(-1px);
+  background-color: rgba(158, 27, 50, 0.06);
+}
+
+.top-bar-social-link svg {
+  width: 15px;
+  height: 15px;
+}
+
+@media (max-width: 768px) {
+  .header-top-bar-inner {
+    padding: 6px 16px;
+  }
+
+  .top-bar-contacts {
+    gap: 8px;
+  }
+
+  .top-bar-link {
+    font-size: 0.70rem;
+    gap: 4px;
+  }
+
+  .top-bar-icon {
+    width: 11px;
+    height: 11px;
+  }
+
+  .top-bar-socials {
+    gap: 6px;
+  }
+
+  .top-bar-social-link {
+    width: 22px;
+    height: 22px;
+  }
+
+  .top-bar-social-link svg {
+    width: 13px;
+    height: 13px;
+  }
+}
+
+/* ==========================================================================
+   Header Top Utility Bar: Contacts (+212) & Social Media
+   High-Precision Luxury Utility Strip (Identical to holding spec)
+   ========================================================================== */
+.header-top-bar {
+  width: 100%;
+  background: #FFFFFF;
+  border-bottom: 1px solid rgba(14, 16, 21, 0.07);
+  box-sizing: border-box;
+}
+
+.header-top-bar-inner {
+  width: 100%;
+  max-width: 100%;
+  padding: 7px 4vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  font-family: var(--font-sans, 'Inter', -apple-system, sans-serif);
+}
+
+.top-bar-contacts {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  white-space: nowrap;
+}
+
+.top-bar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #374151;
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.top-bar-link:hover {
+  color: #9E1B32;
+  transform: translateY(-0.5px);
+}
+
+.top-bar-icon {
+  color: #4B5563;
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.top-bar-link:hover .top-bar-icon {
+  color: #9E1B32;
+}
+
+.top-bar-divider {
+  color: rgba(14, 16, 21, 0.2);
+  font-weight: 300;
+  font-size: 0.82rem;
+  user-select: none;
+  margin: 0 2px;
+}
+
+.top-bar-socials {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.top-bar-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: #374151;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+
+.top-bar-social-link:hover {
+  color: #9E1B32;
+  transform: translateY(-1px);
+  background-color: rgba(158, 27, 50, 0.06);
+}
+
+.top-bar-social-link svg {
+  width: 15px;
+  height: 15px;
+}
+
+@media (max-width: 768px) {
+  .header-top-bar-inner {
+    padding: 6px 16px;
+  }
+  .top-bar-contacts {
+    gap: 8px;
+  }
+  .top-bar-link {
+    font-size: 0.70rem;
+    gap: 4px;
+  }
+  .top-bar-icon {
+    width: 11px;
+    height: 11px;
+  }
+  .top-bar-socials {
+    gap: 6px;
+  }
+  .top-bar-social-link {
+    width: 22px;
+    height: 22px;
+  }
+  .top-bar-social-link svg {
+    width: 13px;
+    height: 13px;
+  }
+}
+
+/* ==========================================================================
    Header: Loam House Style with the 3 Main Projects & Centered Logo
    ========================================================================== */
 .loam-header {
@@ -194,16 +454,24 @@ body {
   left: 0;
   right: 0;
   z-index: 1000;
-  padding: 12px 4vw;
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(14, 16, 21, 0.08);
   box-shadow: 0 4px 20px rgba(14, 16, 21, 0.04);
   transition: transform 0.4s ease, background 0.4s ease;
+}
+
+.loam-header-main {
+  width: 100%;
+  padding: 10px 4vw;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  box-sizing: border-box;
 }
 
 /* 3 Main Projects Navigation */
@@ -253,7 +521,8 @@ body {
   object-fit: contain;
 }
 
-.loam-nav-link:hover, .loam-nav-link.active {
+.loam-nav-link:hover,
+.loam-nav-link.active {
   color: var(--loam-gold, #9E1B32);
 }
 
@@ -393,12 +662,10 @@ body {
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: repeating-linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0) 0px,
-    rgba(0, 0, 0, 0) 2px,
-    rgba(0, 0, 0, 0.12) 3px
-  );
+  background: repeating-linear-gradient(to bottom,
+      rgba(0, 0, 0, 0) 0px,
+      rgba(0, 0, 0, 0) 2px,
+      rgba(0, 0, 0, 0.12) 3px);
   pointer-events: none;
 }
 
@@ -406,7 +673,7 @@ body {
   position: absolute;
   inset: 0;
   z-index: 3;
-  background: 
+  background:
     linear-gradient(to right, rgba(10, 12, 16, 0.82) 0%, rgba(10, 12, 16, 0.45) 45%, rgba(10, 12, 16, 0.05) 75%, transparent 100%),
     linear-gradient(to top, rgba(10, 12, 16, 0.85) 0%, transparent 50%);
 }
@@ -518,7 +785,8 @@ body {
   margin-bottom: 6px;
 }
 
-.card-field input, .card-field select {
+.card-field input,
+.card-field select {
   width: 100%;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -531,7 +799,8 @@ body {
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-.card-field input:focus, .card-field select:focus {
+.card-field input:focus,
+.card-field select:focus {
   border-color: var(--loam-gold-light);
   background: rgba(255, 255, 255, 0.14);
 }
@@ -616,18 +885,14 @@ body {
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: linear-gradient(
-    to right,
-    rgba(10, 12, 16, 0.88) 0%,
-    rgba(10, 12, 16, 0.5) 45%,
-    rgba(10, 12, 16, 0.05) 75%,
-    transparent 100%
-  ),
-  linear-gradient(
-    to top,
-    rgba(10, 12, 16, 0.75) 0%,
-    transparent 35%
-  );
+  background: linear-gradient(to right,
+      rgba(10, 12, 16, 0.88) 0%,
+      rgba(10, 12, 16, 0.5) 45%,
+      rgba(10, 12, 16, 0.05) 75%,
+      transparent 100%),
+    linear-gradient(to top,
+      rgba(10, 12, 16, 0.75) 0%,
+      transparent 35%);
   pointer-events: none;
 }
 
@@ -811,7 +1076,7 @@ body {
 }
 
 .loam-chapter-palmares .loam-chapter-shade {
-  background: 
+  background:
     radial-gradient(ellipse 70% 60% at 16% 48%, rgba(30, 81, 40, 0.32) 0%, transparent 60%),
     linear-gradient(to right, rgba(10, 18, 14, 0.88) 0%, rgba(10, 18, 14, 0.5) 45%, rgba(10, 18, 14, 0.05) 75%, transparent 100%),
     linear-gradient(to top, rgba(10, 18, 14, 0.75) 0%, transparent 35%) !important;
@@ -853,6 +1118,7 @@ body {
 .loam-nav-palmares.active {
   color: #4ade80 !important;
 }
+
 .loam-nav-palmares::after {
   background: #4ade80 !important;
 }
@@ -868,7 +1134,7 @@ body {
 }
 
 .loam-chapter-assalam .loam-chapter-shade {
-  background: 
+  background:
     radial-gradient(ellipse 70% 60% at 16% 48%, rgba(18, 72, 139, 0.32) 0%, transparent 60%),
     linear-gradient(to right, rgba(10, 14, 22, 0.88) 0%, rgba(10, 14, 22, 0.5) 45%, rgba(10, 14, 22, 0.05) 75%, transparent 100%),
     linear-gradient(to top, rgba(10, 14, 22, 0.75) 0%, transparent 35%) !important;
@@ -910,6 +1176,7 @@ body {
 .loam-nav-assalam.active {
   color: #60a5fa !important;
 }
+
 .loam-nav-assalam::after {
   background: #60a5fa !important;
 }
@@ -925,7 +1192,7 @@ body {
 }
 
 .loam-chapter-villas .loam-chapter-shade {
-  background: 
+  background:
     radial-gradient(ellipse 70% 60% at 16% 48%, rgba(15, 118, 110, 0.32) 0%, transparent 60%),
     linear-gradient(to right, rgba(10, 18, 18, 0.88) 0%, rgba(10, 18, 18, 0.5) 45%, rgba(10, 18, 18, 0.05) 75%, transparent 100%),
     linear-gradient(to top, rgba(10, 18, 18, 0.75) 0%, transparent 35%) !important;
@@ -967,6 +1234,7 @@ body {
 .loam-nav-villas.active {
   color: #0F766E !important;
 }
+
 .loam-nav-villas::after {
   background: #0F766E !important;
 }
@@ -976,6 +1244,7 @@ body {
 #project-modal[data-project="palmares"] #modal-price {
   color: #1E5128 !important;
 }
+
 #project-modal[data-project="palmares"] .loam-btn-primary {
   background: linear-gradient(135deg, #1E5128 0%, #2D6A4F 100%) !important;
   box-shadow: 0 4px 14px rgba(30, 81, 40, 0.3) !important;
@@ -985,6 +1254,7 @@ body {
 #project-modal[data-project="assalam"] #modal-price {
   color: #12488B !important;
 }
+
 #project-modal[data-project="assalam"] .loam-btn-primary {
   background: linear-gradient(135deg, #12488B 0%, #1A69BD 100%) !important;
   box-shadow: 0 4px 14px rgba(18, 72, 139, 0.3) !important;
@@ -994,6 +1264,7 @@ body {
 #project-modal[data-project="villas"] #modal-price {
   color: #0F766E !important;
 }
+
 #project-modal[data-project="villas"] .loam-btn-primary {
   background: linear-gradient(135deg, #0F766E 0%, #14B8A6 100%) !important;
   box-shadow: 0 4px 14px rgba(15, 118, 110, 0.3) !important;
@@ -1022,7 +1293,8 @@ body {
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-.loam-tag-btn.active, .loam-tag-btn:hover {
+.loam-tag-btn.active,
+.loam-tag-btn:hover {
   background: #9E1B32;
   color: #FFFFFF;
   border-color: #9E1B32;
@@ -1032,25 +1304,30 @@ body {
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1024px) {
-  .loam-header {
+  .loam-header-main {
     grid-template-columns: auto 1fr auto;
-    padding: 14px 5vw;
+    padding: 10px 5vw;
   }
+
   .loam-nav-projects {
     display: none;
   }
+
   .loam-hero {
     grid-template-columns: 1fr;
     gap: 40px;
     padding-top: 100px;
   }
+
   .loam-hero-card {
     max-width: 100%;
     margin-left: 0;
   }
+
   .loam-plans-grid {
     grid-template-columns: 1fr;
   }
+
   .loam-footer-grid {
     grid-template-columns: 1fr 1fr;
     gap: 32px;
@@ -1109,7 +1386,8 @@ body {
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-.loam-plan-tab.active, .loam-plan-tab:hover {
+.loam-plan-tab.active,
+.loam-plan-tab:hover {
   background: #9E1B32;
   color: #FFFFFF;
   border-color: #9E1B32;
@@ -1441,7 +1719,9 @@ body {
    Mobile Responsive Architecture for Loam House Portal
    ========================================================================== */
 @media (max-width: 900px) {
-  html, body {
+
+  html,
+  body {
     overflow-x: hidden !important;
     overflow-y: auto !important;
     width: 100% !important;
@@ -1452,12 +1732,21 @@ body {
 
   .loam-header {
     display: flex !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-    padding: 12px 18px !important;
+    flex-direction: column !important;
+    padding: 0 !important;
     height: auto !important;
     background: rgba(255, 255, 255, 0.96) !important;
     border-bottom: 1px solid rgba(14, 16, 21, 0.08) !important;
+  }
+
+  .loam-header-main {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 10px 18px !important;
+    height: auto !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
   }
 
   .loam-logo-lockup {
@@ -1483,7 +1772,8 @@ body {
   }
 
   .loam-nav-projects {
-    display: none !important; /* Clean header bar on mobile */
+    display: none !important;
+    /* Clean header bar on mobile */
   }
 
   .desktop-only {
@@ -1594,10 +1884,12 @@ body {
     margin-bottom: 4px !important;
   }
 
-  .card-field input, .card-field select {
+  .card-field input,
+  .card-field select {
     min-height: 48px !important;
     padding: 12px 14px !important;
-    font-size: 16px !important; /* Prevents auto-zoom on iOS */
+    font-size: 16px !important;
+    /* Prevents auto-zoom on iOS */
     border-radius: 10px !important;
     box-sizing: border-box !important;
   }
@@ -1813,6 +2105,7 @@ body {
   .loam-actions-row {
     grid-template-columns: 1fr !important;
   }
+
   .loam-hero-actions {
     grid-template-columns: 1fr !important;
   }
@@ -1916,17 +2209,18 @@ body {
   .loam-maps-box {
     grid-template-columns: 1fr !important;
   }
+
   .loam-maps-info-col {
     border-right: 0 !important;
     border-bottom: 1px solid rgba(14, 16, 21, 0.08) !important;
     padding: 24px 20px !important;
   }
+
   .loam-maps-frame-col {
     min-height: 340px !important;
   }
+
   .loam-maps-frame-col iframe {
     min-height: 340px !important;
   }
 }
-
-

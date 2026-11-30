@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="fr" class="lenis lenis-smooth">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Les Villas Assalam — Asharq Al Awsat Group | Villas de Luxe Vue Mer à Malabata Tanger</title>
-  <meta name="description" content="Découvrez Les Villas Assalam par Asharq Al Awsat Group à Malabata Tanger : villas jumelées contemporaines de 360 m² sur 300 m² de terrain avec vue mer imprenable, solarium et piscine.">
+  <meta name="description"
+    content="Découvrez Les Villas Assalam par Asharq Al Awsat Group à Malabata Tanger : villas jumelées contemporaines de 360 m² sur 300 m² de terrain avec vue mer imprenable, solarium et piscine.">
   <link rel="icon" type="image/png" href="assets/emblem_gold.png">
 
   <!-- Unified Brand Typography: Inter & Cairo (matching Perfect Rental / perfectrental.ma) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="styles/loam.css">
@@ -19,36 +23,83 @@
   <!-- Smooth Scrolling -->
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
 </head>
+
 <body data-project="villas">
 
   <!-- ==========================================================================
        Master Site Header (Loam House Style)
        ========================================================================== -->
   <header class="loam-header">
-    <nav class="loam-nav-projects" aria-label="Navigation Projets">
-      <a href="real-estate.html" class="loam-nav-link">← Collection</a>
-      <a href="palmares.html" class="loam-nav-link">
-        <span class="loam-nav-badge"><img src="assets/projects/chip_emblem_palmares.png" alt="Palmares"></span>
-        <span>01. Palmares</span>
-      </a>
-      <a href="residence-assalam.html" class="loam-nav-link">
-        <span class="loam-nav-badge"><img src="assets/projects/chip_emblem_assalam.png" alt="Assalam"></span>
-        <span>02. Assalam</span>
-      </a>
-      <a href="villas-assalam.html" class="loam-nav-link active">
-        <span class="loam-nav-badge"><img src="assets/projects/chip_emblem_villas.png" alt="Villas Malabata"></span>
-        <span>03. Villas Malabata</span>
-      </a>
-    </nav>
+    <!-- Top Utility Bar: Contacts (+212) & Social Icons -->
+    <div class="header-top-bar">
+      <div class="header-top-bar-inner">
+        <div class="top-bar-contacts">
+          <a href="tel:+212600907262" class="top-bar-link" title="Standard Groupe">
+            <svg class="top-bar-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              <path d="M14.05 2a9 9 0 0 1 8 7.94M14.05 6A5 5 0 0 1 18 10"/>
+            </svg>
+            <span>+212 600 907 262</span>
+          </a>
+          <span class="top-bar-divider" aria-hidden="true">|</span>
+          <a href="tel:+212665877177" class="top-bar-link" title="Direction">
+            <svg class="top-bar-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              <path d="M14.05 2a9 9 0 0 1 8 7.94M14.05 6A5 5 0 0 1 18 10"/>
+            </svg>
+            <span>+212 665 877 177</span>
+          </a>
+        </div>
+        <div class="top-bar-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="top-bar-social-link" aria-label="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="top-bar-social-link" aria-label="Facebook">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.99 22 12c0-5.523-4.477-10-10-10z"/>
+            </svg>
+          </a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="top-bar-social-link" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="4" ry="4"/>
+              <polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
 
-    <a href="real-estate.html" class="loam-logo-lockup" aria-label="Asharq Al Awsat Group Immobilier">
-      <img src="assets/logo_gold.png" alt="Asharq Al Awsat Group">
-    </a>
+    <!-- Main Navigation Bar -->
+    <div class="loam-header-main">
+      <nav class="loam-nav-projects" aria-label="Navigation Projets">
+        <a href="real-estate.html" class="loam-nav-link">← Collection</a>
+        <a href="palmares.html" class="loam-nav-link">
+          <span class="loam-nav-badge"><img src="assets/projects/chip_emblem_palmares.png" alt="Palmares"></span>
+          <span>01. Palmares</span>
+        </a>
+        <a href="residence-assalam.html" class="loam-nav-link">
+          <span class="loam-nav-badge"><img src="assets/projects/chip_emblem_assalam.png" alt="Assalam"></span>
+          <span>02. Assalam</span>
+        </a>
+        <a href="villas-assalam.html" class="loam-nav-link active">
+          <span class="loam-nav-badge"><img src="assets/projects/chip_emblem_villas.png" alt="Villas Malabata"></span>
+          <span>03. Villas Malabata</span>
+        </a>
+      </nav>
 
-    <div class="loam-header-ctas">
-      <a href="#inquiry" class="loam-btn-primary">
-        <span>Visite Privée</span>
+      <a href="real-estate.html" class="loam-logo-lockup" aria-label="Asharq Al Awsat Group Immobilier">
+        <img src="assets/logo_gold.png" alt="Asharq Al Awsat Group">
       </a>
+
+      <div class="loam-header-ctas">
+        <a href="#inquiry" class="loam-btn-primary">
+          <span>Visite Privée</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -78,16 +129,22 @@
         </div>
 
         <div class="proj-official-logo-wrap">
-          <img src="assets/projects/logo_villas.png" alt="Logo Officiel Les Villas Assalam" class="proj-official-logo-img">
+          <img src="assets/projects/logo_villas.png" alt="Logo Officiel Les Villas Assalam"
+            class="proj-official-logo-img">
         </div>
 
         <h1 class="proj-hero-title">
-          Les Villas Assalam <span class="proj-badge sold-out" style="font-size: 0.95rem; vertical-align: middle; margin-left: 10px;">SOLD OUT</span>
+          Les Villas Assalam <span class="proj-badge sold-out"
+            style="font-size: 0.95rem; vertical-align: middle; margin-left: 10px;">SOLD OUT</span>
           <em>Projet de Villas Jumelées • Vue Magnifique sur Mer.</em>
         </h1>
 
         <p class="proj-hero-summary">
-          Découvrez cette somptueuse villa contemporaine de <strong>300 m² de terrain</strong> avec une vue imprenable sur la mer, située dans le quartier le plus prestigieux de <strong>Malabata, Tanger</strong>. Proposée par Les Villas Assalam, cette propriété d'exception offre <strong>360 m² habitables sur 4 niveaux</strong>, solarium panoramique et jardin privatif. <strong>Ce domaine confidentiel est aujourd'hui intégralement vendu (Sold Out).</strong>
+          Découvrez cette somptueuse villa contemporaine de <strong>300 m² de terrain</strong> avec une vue imprenable
+          sur la mer, située dans le quartier le plus prestigieux de <strong>Malabata, Tanger</strong>. Proposée par Les
+          Villas Assalam, cette propriété d'exception offre <strong>360 m² habitables sur 4 niveaux</strong>, solarium
+          panoramique et jardin privatif. <strong>Ce domaine confidentiel est aujourd'hui intégralement vendu (Sold
+            Out).</strong>
         </p>
 
         <!-- Key Metrics Strip -->
@@ -114,10 +171,16 @@
         <div class="proj-hero-actions">
           <a href="#inquiry" class="loam-btn-primary" style="padding: 14px 28px;">
             <span>Demande de Visite Privée sur Place</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
           </a>
-          <a href="https://wa.me/212600907262?text=Bonjour,%20je%20souhaite%20des%20informations%20et%20une%20visite%20pour%20Les%20Villas%20Assalam%20Malabata" target="_blank" class="loam-btn-outline" style="padding: 14px 24px; gap: 8px;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+          <a href="https://wa.me/212600907262?text=Bonjour,%20je%20souhaite%20des%20informations%20et%20une%20visite%20pour%20Les%20Villas%20Assalam%20Malabata"
+            target="_blank" class="loam-btn-outline" style="padding: 14px 24px; gap: 8px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+            </svg>
             <span>WhatsApp Conseiller Malabata (+212 600 907 262)</span>
           </a>
           <a href="tel:+212661103547" class="loam-btn-outline" style="padding: 14px 20px;">
@@ -141,15 +204,19 @@
           </h2>
 
           <p class="proj-lead-p">
-            Découvrez cette somptueuse villa de 300 m² avec une vue imprenable sur la mer, située dans le quartier prestigieux de Malabata, Tanger. Proposée par <strong>Les Villas Assalam</strong>, cette propriété est l'occasion rêvée d'acquérir une demeure de haut standing à un emplacement idéal.
+            Découvrez cette somptueuse villa de 300 m² avec une vue imprenable sur la mer, située dans le quartier
+            prestigieux de Malabata, Tanger. Proposée par <strong>Les Villas Assalam</strong>, cette propriété est
+            l'occasion rêvée d'acquérir une demeure de haut standing à un emplacement idéal.
           </p>
 
           <p class="proj-lead-p">
-            Bâti sur une colline privilégiée surplombant la Méditerranée, ce projet à taille humaine allie intimité exclusive, modernité des lignes architecturales et personnalisation totale selon vos goûts et aspirations.
+            Bâti sur une colline privilégiée surplombant la Méditerranée, ce projet à taille humaine allie intimité
+            exclusive, modernité des lignes architecturales et personnalisation totale selon vos goûts et aspirations.
           </p>
 
           <div class="proj-quote-box">
-            « Vivre à Malabata dans une villa contemporaine de 360 m², c'est s'offrir le panorama du Détroit au réveil et la tranquillité d'un domaine privé entièrement sécurisé. »
+            « Vivre à Malabata dans une villa contemporaine de 360 m², c'est s'offrir le panorama du Détroit au réveil
+            et la tranquillité d'un domaine privé entièrement sécurisé. »
             <div style="font-size: 0.82rem; font-style: normal; margin-top: 10px; color: var(--loam-gold-light);">
               — Département Promotion Immobilière • Asharq Al Awsat Group
             </div>
@@ -159,8 +226,10 @@
         <div class="proj-story-visual">
           <img src="assets/projects/villas_2.jpg" alt="Perspective Villas Assalam Malabata">
           <div class="proj-visual-caption">
-            <h3 style="font-family: var(--font-serif); font-size: 1.5rem; font-weight: 400; margin-bottom: 4px;">Épure & Volumes Lumineux</h3>
-            <p style="font-size: 0.88rem; color: rgba(255, 255, 255, 0.8); margin: 0;">Baies vitrées panoramiques toute hauteur et terrasses en cascade face à l'horizon bleu.</p>
+            <h3 style="font-family: var(--font-serif); font-size: 1.5rem; font-weight: 400; margin-bottom: 4px;">Épure &
+              Volumes Lumineux</h3>
+            <p style="font-size: 0.88rem; color: rgba(255, 255, 255, 0.8); margin: 0;">Baies vitrées panoramiques toute
+              hauteur et terrasses en cascade face à l'horizon bleu.</p>
           </div>
         </div>
       </div>
@@ -179,7 +248,9 @@
             Malabata, <em>l'Adresse la Plus Convoitée de Tanger.</em>
           </h2>
           <p class="proj-lead-p" style="font-size: 1.05rem;">
-            Niché sur les hauteurs de Malabata, le domaine offre un cadre résidentiel serein et prestigieux, à proximité immédiate des plages de la baie, du Casino, de la gare TGV et des hôtels de luxe, avec un accès rapide aux rocades urbaines.
+            Niché sur les hauteurs de Malabata, le domaine offre un cadre résidentiel serein et prestigieux, à proximité
+            immédiate des plages de la baie, du Casino, de la gare TGV et des hôtels de luxe, avec un accès rapide aux
+            rocades urbaines.
           </p>
 
           <div class="proj-points-list" style="margin-top: 24px;">
@@ -202,12 +273,21 @@
           </div>
 
           <div style="display: flex; gap: 14px; margin-top: 24px; flex-wrap: wrap;">
-            <a href="https://www.google.com/maps/place/Malabata,+Tanger/@35.7800557,-5.7642172,15z" target="_blank" rel="noopener" class="loam-btn-primary" style="padding: 12px 22px; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 8px;">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <a href="https://www.google.com/maps/place/Malabata,+Tanger/@35.7800557,-5.7642172,15z" target="_blank"
+              rel="noopener" class="loam-btn-primary"
+              style="padding: 12px 22px; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 8px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
               <span>Ouvrir dans Google Maps</span>
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+              </svg>
             </a>
-            <a href="https://maps.google.com/?daddr=35.7800557,-5.7642172" target="_blank" rel="noopener" class="loam-btn-outline" style="padding: 12px 20px; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 8px;">
+            <a href="https://maps.google.com/?daddr=35.7800557,-5.7642172" target="_blank" rel="noopener"
+              class="loam-btn-outline"
+              style="padding: 12px 20px; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 8px;">
               <span>Calculer l'Itinéraire GPS</span>
             </a>
           </div>
@@ -216,20 +296,22 @@
         <div class="proj-map-card">
           <div class="proj-map-header">
             <div class="proj-map-badge">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="#EA4335"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#EA4335">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
               <span>Les Villas Assalam • Malabata Tanger</span>
             </div>
-            <a href="https://www.google.com/maps/place/Malabata,+Tanger/@35.7800557,-5.7642172,15z" target="_blank" rel="noopener" class="proj-map-ext-link">
+            <a href="https://www.google.com/maps/place/Malabata,+Tanger/@35.7800557,-5.7642172,15z" target="_blank"
+              rel="noopener" class="proj-map-ext-link">
               <span>Google Maps ↗</span>
             </a>
           </div>
 
           <div class="proj-map-frame-wrap">
-            <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.5!2d-5.7642172!3d35.7800557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0c7f86939ab769%3A0x24a87304372b8ceb!2sMalabata!5e0!3m2!1sfr!2sma!4v1711111111111!5m2!1sfr!2sma" 
-              title="Localisation Google Maps - Les Villas Assalam Malabata Tanger" 
-              loading="lazy" 
-              allowfullscreen="" 
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.5!2d-5.7642172!3d35.7800557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0c7f86939ab769%3A0x24a87304372b8ceb!2sMalabata!5e0!3m2!1sfr!2sma!4v1711111111111!5m2!1sfr!2sma"
+              title="Localisation Google Maps - Les Villas Assalam Malabata Tanger" loading="lazy" allowfullscreen=""
               referrerpolicy="no-referrer-when-downgrade">
             </iframe>
           </div>
@@ -258,7 +340,10 @@
       <div class="proj-specs-grid">
         <div class="proj-spec-card">
           <div class="proj-spec-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
           </div>
           <span class="proj-spec-label">Typologie</span>
           <div class="proj-spec-val">Villas Jumelées</div>
@@ -267,7 +352,10 @@
 
         <div class="proj-spec-card">
           <div class="proj-spec-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M3 9h18M9 21V9" />
+            </svg>
           </div>
           <span class="proj-spec-label">Surface Bâtie</span>
           <div class="proj-spec-val">360 m² Habitable</div>
@@ -276,7 +364,10 @@
 
         <div class="proj-spec-card">
           <div class="proj-spec-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+            </svg>
           </div>
           <span class="proj-spec-label">Surface Parcelle</span>
           <div class="proj-spec-val">300 m² de Terrain</div>
@@ -285,7 +376,10 @@
 
         <div class="proj-spec-card">
           <div class="proj-spec-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <line x1="12" y1="4" x2="12" y2="20" />
+            </svg>
           </div>
           <span class="proj-spec-label">Chambres & Bains</span>
           <div class="proj-spec-val">3–4 Chambres • 4 SDB</div>
@@ -294,7 +388,10 @@
 
         <div class="proj-spec-card">
           <div class="proj-spec-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="22" height="18" rx="2"/><path d="M7 15h10M7 9h10"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="1" y="3" width="22" height="18" rx="2" />
+              <path d="M7 15h10M7 9h10" />
+            </svg>
           </div>
           <span class="proj-spec-label">Garage & Accès</span>
           <div class="proj-spec-val">Garage Fermé Titré</div>
@@ -304,7 +401,9 @@
 
         <div class="proj-spec-card">
           <div class="proj-spec-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+            </svg>
           </div>
           <span class="proj-spec-label">Conditions Prix</span>
           <div class="proj-spec-val">3 500 000 DH (3,5 MDH)</div>
@@ -313,7 +412,10 @@
 
         <div class="proj-spec-card" style="border-color: rgba(76, 175, 80, 0.4); background: rgba(76, 175, 80, 0.05);">
           <div class="proj-spec-icon" style="background: rgba(76, 175, 80, 0.15); color: #4CAF50;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
           </div>
           <span class="proj-spec-label" style="color: #4CAF50;">Garantie Notariale</span>
           <div class="proj-spec-val" style="color: #4CAF50;">100% Déclaré</div>
@@ -339,72 +441,96 @@
         <div class="proj-amenity-card">
           <div class="proj-amenity-head">
             <div class="proj-amenity-icon-box">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M2 12a10 10 0 0 0 20 0M2 12a10 10 0 0 1 20 0"/><circle cx="12" cy="12" r="3"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 12h20M2 12a10 10 0 0 0 20 0M2 12a10 10 0 0 1 20 0" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
             </div>
             <h3 class="proj-amenity-title">Vue Imprenable sur la Mer</h3>
           </div>
           <p class="proj-amenity-desc">
-            Orientation dominante sur la baie de Malabata offrant des couchers de soleil spectaculaires sur le Détroit et les côtes ibériques.
+            Orientation dominante sur la baie de Malabata offrant des couchers de soleil spectaculaires sur le Détroit
+            et les côtes ibériques.
           </p>
         </div>
 
         <div class="proj-amenity-card">
           <div class="proj-amenity-head">
             <div class="proj-amenity-icon-box">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20c2-1 4-1 6 0s4 1 6 0 4-1 6 0M2 16c2-1 4-1 6 0s4 1 6 0 4-1 6 0"/><circle cx="12" cy="7" r="4"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 20c2-1 4-1 6 0s4 1 6 0 4-1 6 0M2 16c2-1 4-1 6 0s4 1 6 0 4-1 6 0" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
             </div>
             <h3 class="proj-amenity-title">Piscine & Jardin Privatif</h3>
           </div>
           <p class="proj-amenity-desc">
-            Bassin privatif creusé au sein de votre parcelle de 300 m² avec terrasse solarium pour des moments de détente en famille en toute intimité.
+            Bassin privatif creusé au sein de votre parcelle de 300 m² avec terrasse solarium pour des moments de
+            détente en famille en toute intimité.
           </p>
         </div>
 
         <div class="proj-amenity-card">
           <div class="proj-amenity-head">
             <div class="proj-amenity-icon-box">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
             </div>
             <h3 class="proj-amenity-title">Domaine Clôturé & Sécurisé</h3>
           </div>
           <p class="proj-amenity-desc">
-            Ensemble résidentiel confidentiel avec enceinte fermée, gardiennage permanent 24h/24 et surveillance discrète pour votre sérénité.
+            Ensemble résidentiel confidentiel avec enceinte fermée, gardiennage permanent 24h/24 et surveillance
+            discrète pour votre sérénité.
           </p>
         </div>
 
         <div class="proj-amenity-card">
           <div class="proj-amenity-head">
             <div class="proj-amenity-icon-box">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20" />
+              </svg>
             </div>
             <h3 class="proj-amenity-title">Solarium Panoramique (Toit)</h3>
           </div>
           <p class="proj-amenity-desc">
-            Dernier niveau aménagé en terrasse ciel ouvert avec vue panoramique à 360°, prêt pour salon extérieur d'été et espace détente.
+            Dernier niveau aménagé en terrasse ciel ouvert avec vue panoramique à 360°, prêt pour salon extérieur d'été
+            et espace détente.
           </p>
         </div>
 
         <div class="proj-amenity-card">
           <div class="proj-amenity-head">
             <div class="proj-amenity-icon-box">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
             </div>
             <h3 class="proj-amenity-title">Espace de Jeux Enfants</h3>
           </div>
           <p class="proj-amenity-desc">
-            Aire dédiée aux enfants au sein du domaine pour leur permettre de s'amuser en plein air dans un environnement entièrement protégé.
+            Aire dédiée aux enfants au sein du domaine pour leur permettre de s'amuser en plein air dans un
+            environnement entièrement protégé.
           </p>
         </div>
 
         <div class="proj-amenity-card">
           <div class="proj-amenity-head">
             <div class="proj-amenity-icon-box">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
             </div>
             <h3 class="proj-amenity-title">Écoles & Commodités Proches</h3>
           </div>
           <p class="proj-amenity-desc">
-            Accès immédiat aux établissements scolaires de premier plan (crèche, maternelle, primaire, collège) et aux commerces de Malabata.
+            Accès immédiat aux établissements scolaires de premier plan (crèche, maternelle, primaire, collège) et aux
+            commerces de Malabata.
           </p>
         </div>
       </div>
@@ -479,7 +605,8 @@
           <button type="button" class="proj-plan-btn active" onclick="switchPlan('ss')">
             <div>
               <strong>Sous-Sol Aménageable (120 m²)</strong>
-              <div style="font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 2px;">Garage fermé titré • Buanderie • Suite de service • Espace loisirs</div>
+              <div style="font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 2px;">Garage fermé titré •
+                Buanderie • Suite de service • Espace loisirs</div>
             </div>
             <span class="plan-tag">Niveau -1</span>
           </button>
@@ -487,7 +614,8 @@
           <button type="button" class="proj-plan-btn" onclick="switchPlan('rdc')">
             <div>
               <strong>Rez-de-Chaussée de Réception (120 m²)</strong>
-              <div style="font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 2px;">Double salon ouvert sur jardin & piscine • Cuisine dînatoire</div>
+              <div style="font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 2px;">Double salon ouvert sur
+                jardin & piscine • Cuisine dînatoire</div>
             </div>
             <span class="plan-tag">Niveau 0 (Jardin)</span>
           </button>
@@ -495,7 +623,8 @@
           <button type="button" class="proj-plan-btn" onclick="switchPlan('etage')">
             <div>
               <strong>Étage Nuit & Master Suite (120 m²)</strong>
-              <div style="font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 2px;">Master suite vue mer avec dressing • 2 suites enfants avec terrasses</div>
+              <div style="font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 2px;">Master suite vue mer avec
+                dressing • 2 suites enfants avec terrasses</div>
             </div>
             <span class="plan-tag">Niveau +1 (Vue Mer)</span>
           </button>
@@ -503,7 +632,8 @@
           <button type="button" class="proj-plan-btn" onclick="switchPlan('solarium')">
             <div>
               <strong>Solarium & Toit-Terrasse Panoramique</strong>
-              <div style="font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 2px;">Lounge extérieur vue mer à 360° • Espace barbecue & détente</div>
+              <div style="font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 2px;">Lounge extérieur vue mer à
+                360° • Espace barbecue & détente</div>
             </div>
             <span class="plan-tag">Rooftop Horizon</span>
           </button>
@@ -516,7 +646,8 @@
         </div>
 
         <div class="proj-plan-viewer">
-          <img id="plan-img-display" src="assets/projects/live/villas/LETEST-5-1024x724.png" alt="Distribution Villa Assalam">
+          <img id="plan-img-display" src="assets/projects/live/villas/LETEST-5-1024x724.png"
+            alt="Distribution Villa Assalam">
         </div>
       </div>
     </section>
@@ -537,7 +668,9 @@
           Réservez Votre Visite Privée <em>aux Villas Assalam</em>
         </h2>
         <p style="color: rgba(255, 255, 255, 0.75); font-size: 1.1rem; line-height: 1.6;">
-          Nos conseillers en immobilier de prestige vous accueillent sur place à Malabata pour une visite immersive des parcelles et villas en construction, avec remise du dossier architectural et échange sur les options de finition.
+          Nos conseillers en immobilier de prestige vous accueillent sur place à Malabata pour une visite immersive des
+          parcelles et villas en construction, avec remise du dossier architectural et échange sur les options de
+          finition.
         </p>
 
         <form class="loam-contact-form" id="villas-form">
@@ -555,7 +688,8 @@
           <div class="card-field">
             <label for="v-type">Projet d'Acquisition</label>
             <select id="v-type">
-              <option value="brut" selected>Villa Jumelée (300 m² terrain / 360 m² bâti) — 3 500 000 DH (3,5 MDH / Sold Out)</option>
+              <option value="brut" selected>Villa Jumelée (300 m² terrain / 360 m² bâti) — 3 500 000 DH (3,5 MDH / Sold
+                Out)</option>
               <option value="cle">Villa Clé en Main avec Finitions Personnalisées Haut Standing</option>
             </select>
           </div>
@@ -569,9 +703,12 @@
             Confirmer la Demande de Visite Privée
           </button>
 
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; flex-wrap: wrap; gap: 10px;">
+          <div
+            style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; flex-wrap: wrap; gap: 10px;">
             <span class="card-trust">✦ Direct promoteur Asharq Al Awsat • 0% de commission</span>
-            <a href="https://wa.me/212600907262?text=Bonjour,%20je%20souhaite%20visiter%20Les%20Villas%20Assalam%20Malabata" target="_blank" style="color: var(--loam-gold-light); font-size: 0.84rem; text-decoration: none; font-weight: 600;">
+            <a href="https://wa.me/212600907262?text=Bonjour,%20je%20souhaite%20visiter%20Les%20Villas%20Assalam%20Malabata"
+              target="_blank"
+              style="color: var(--loam-gold-light); font-size: 0.84rem; text-decoration: none; font-weight: 600;">
               Ou contact direct WhatsApp : +212 600 907 262 →
             </a>
           </div>
@@ -599,7 +736,8 @@
           <div class="proj-cross-body">
             <div class="proj-cross-badge">Chapitre 01 • Moyen Standing d'Exception</div>
             <h3 class="proj-cross-title">Résidence Palmares</h3>
-            <p style="font-size: 0.9rem; color: rgba(255,255,255,0.75); margin: 0;">Studios, appartements 1 à 4 chambres, duplex et commerces avec 4 piscines. Dès 646 000 DH.</p>
+            <p style="font-size: 0.9rem; color: rgba(255,255,255,0.75); margin: 0;">Studios, appartements 1 à 4
+              chambres, duplex et commerces avec 4 piscines. Dès 646 000 DH.</p>
           </div>
         </a>
 
@@ -607,9 +745,12 @@
           <img src="assets/projects/assalam_hero.jpg" alt="Résidence Assalam Tanger Vue Mer">
           <div class="proj-cross-shade"></div>
           <div class="proj-cross-body">
-            <div class="proj-cross-badge" style="background: rgba(220, 38, 38, 0.2); border-color: rgba(220, 38, 38, 0.5); color: #FCA5A5;">Chapitre 02 • SOLD OUT (100% Vendu)</div>
+            <div class="proj-cross-badge"
+              style="background: rgba(220, 38, 38, 0.2); border-color: rgba(220, 38, 38, 0.5); color: #FCA5A5;">Chapitre
+              02 • SOLD OUT (100% Vendu)</div>
             <h3 class="proj-cross-title">Résidence Assalam</h3>
-            <p style="font-size: 0.9rem; color: rgba(255,255,255,0.75); margin: 0;">Appartements familiaux vue mer avec piscine et mosquée. Entièrement commercialisé • 100% Vendu.</p>
+            <p style="font-size: 0.9rem; color: rgba(255,255,255,0.75); margin: 0;">Appartements familiaux vue mer avec
+              piscine et mosquée. Entièrement commercialisé • 100% Vendu.</p>
           </div>
         </a>
       </div>
@@ -629,7 +770,8 @@
       <div class="loam-footer-col">
         <img src="assets/logo_gold.png" alt="Asharq Al Awsat Group" style="height: 48px; margin-bottom: 16px;">
         <p style="font-size: 0.9rem; line-height: 1.6; max-width: 340px;">
-          Asharq Al Awsat Group • Plus de 35 années d'excellence et d'intégrité dans le développement résidentiel à Tanger, Maroc.
+          Asharq Al Awsat Group • Plus de 35 années d'excellence et d'intégrité dans le développement résidentiel à
+          Tanger, Maroc.
         </p>
       </div>
 
@@ -646,9 +788,11 @@
         <h4>Navigation Groupe</h4>
         <ul>
           <li><a href="https://asharq-al-awsat-holding.vercel.app" target="_blank">Portail Holding Groupe</a></li>
-          <li><a href="https://asharq-al-awsat-holding.vercel.app/car-rental.html" target="_blank">Location de Voitures</a></li>
+          <li><a href="https://asharq-al-awsat-holding.vercel.app/car-rental.html" target="_blank">Location de
+              Voitures</a></li>
           <li><a href="https://asharq-al-awsat-holding.vercel.app#story" target="_blank">Le Mot de la Famille</a></li>
-          <li><a href="https://asharq-al-awsat-holding.vercel.app#contact" target="_blank">Siège Social Mohamed V</a></li>
+          <li><a href="https://asharq-al-awsat-holding.vercel.app#contact" target="_blank">Siège Social Mohamed V</a>
+          </li>
         </ul>
       </div>
 
@@ -665,7 +809,17 @@
 
     <div class="loam-footer-bottom">
       <div>© 2026 Asharq Al Awsat Group • Les Villas Assalam.</div>
-      <div style="color: rgba(255,255,255,0.85);">Made by <a href="https://clarodigi.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; color: #f5bac5; text-decoration: none; font-weight: 700; transition: color 0.2s;" onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='#f5bac5'"><img src="assets/clarodigi/favicon-tight.png" alt="Clarodigi" style="width: 16px; height: 16px; object-fit: contain; vertical-align: middle;" /> Clarodigi</a> • Designed by Adam Doukali — <a href="https://clarodigi.com" target="_blank" rel="noopener" style="color: #c42340; text-decoration: none; font-weight: 700; letter-spacing: 0.5px; display: inline-flex; align-items: center; gap: 4px;">CLARODIGI.COM <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 1.5h8v8M10.5 1.5L1.5 10.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a></div>
+      <div style="color: rgba(255,255,255,0.85);">Made by <a href="https://clarodigi.com" target="_blank" rel="noopener"
+          style="display: inline-flex; align-items: center; gap: 6px; color: #f5bac5; text-decoration: none; font-weight: 700; transition: color 0.2s;"
+          onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='#f5bac5'"><img
+            src="assets/clarodigi/favicon-tight.png" alt="Clarodigi"
+            style="width: 16px; height: 16px; object-fit: contain; vertical-align: middle;" /> Clarodigi</a> • Designed
+        by Adam Doukali — <a href="https://clarodigi.com" target="_blank" rel="noopener"
+          style="color: #c42340; text-decoration: none; font-weight: 700; letter-spacing: 0.5px; display: inline-flex; align-items: center; gap: 4px;">CLARODIGI.COM
+          <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+            <path d="M2.5 1.5h8v8M10.5 1.5L1.5 10.5" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" />
+          </svg></a></div>
       <div>100% Déclaré • Titres Fonciers Disponibles</div>
     </div>
   </footer>
@@ -727,4 +881,5 @@
     }
   </script>
 </body>
+
 </html>
